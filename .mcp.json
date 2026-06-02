@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "devpilot": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--project", "src/DevPilot.McpServer/DevPilot.McpServer.csproj"],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
